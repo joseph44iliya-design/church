@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gallery - COCIN LCC Giri</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f7fb;
+}
+
+nav{
+    background-color:navy;
+    padding:15px 20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+}
+
+.nav-logo{
+    width:50px;
+    height:50px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.gallery-banner{
+    background:linear-gradient(135deg, navy, skyblue);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.gallery-section{
+    padding:50px 20px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.gallery-item{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.gallery-item:hover{
+    transform:translateY(-5px);
+}
+
+.gallery-item img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+}
+
+.gallery-item p{
+    text-align:center;
+    padding:15px;
+    font-weight:bold;
+    color:navy;
+}
+
+footer{
+    background:navy;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-wrap:wrap;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <img src="logo.png" alt="COCIN Logo" class="nav-logo">
+
+    <a href="now.html">Home</a>
+    <a href="church.html">Church</a>
+    <a href="school.html">School</a>
+    <a href="announcement.html">Announcements</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="gallery-banner">
+    <h1>Church Gallery</h1>
+    <p>Moments and Activities at COCIN LCC Giri</p>
+</section>
+
+<section class="gallery-section">
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="church-pic.jpeg" alt="Church Building">
+            <p>COCIN LCC Giri Church Building</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="reverend-preaching.png" alt="Reverend Preaching">
+            <p>Rev. Cabala Mwasara Ministering</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="choir.jpg" alt="Church Choir">
+            <p>Church Choir</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="women-fellowship.png" alt="Women Fellowship">
+            <p>Women Fellowship</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="banner.jpg" alt="Church Band">
+            <p>Church Band</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="congregation.jpg" alt="Church Members">
+            <p>Church Congregation</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 COCIN LCC Giri. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
